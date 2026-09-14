@@ -1,12 +1,11 @@
 # Hi, I'm Anisha 👋  
 Welcome to my royal corner of GitHub 👑✨
 
-🎓 2nd Sem Electronics & Communication Engineering  
-🎨 Artist | 💻 Learning to Code (JavaScript, C,C++ ,SQL)  
+🎓 Electronics & Communication Engineering  
+🎨 Artist | 💻 Learning to Code (JavaScript, C,C++ ,SQL,NODE.JS)  
 
 ## 💼 What I Do (besides vibe)
-- 🌐 Building websites one broken div at a time  
-- 🤖 Dreaming of interactive mascots and AI magic   
+- 🌐 Building websites  
 - 🎨 Mixing digital + traditional art like a code witch  
 
 ## 🚀 Projects
